@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Heaven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="section-main">
+    <img class="section-main-logo" src="img/logo.svg" alt="Book logo">
+    <h1 class="section-main-title">Book Paradise</h1>
+    <h2 class="section-main-subtitle">Discover the next great book</h2>
+    <a class="section-main-button" href="#about">Learn more</a>
+  </main>
+
+  <section class="second-section" id="about">
+    <div class="second-section-text">
+      <h2>About the library</h2>
+      <p>Book Paradise is a quiet place for people who love to read. Our shelves hold classics, modern novels, science books and textbooks for school and university.</p>
+      <p>The library was founded by Olena Marchenko, a teacher who wanted every neighbourhood to have a warm room, a good chair and a book waiting for you.</p>
+      <p>Come to read, study or simply rest with a cup of tea.</p>
+    </div>
+    <div class="second-section-image" role="img" aria-label="Library shelves"></div>
+  </section>
+
+  <section class="third-section">
+    <h2>Recommended books</h2>
+    <div class="books">
+      <article class="book">
+        <a href="https://www.ukrlib.com.ua/world/printitzip.php?tid=490" target="_blank" rel="noopener">
+          <div class="book-cover cover-1">The Little Prince</div>
+          <h3>The Little Prince</h3>
+        </a>
+        <p>Antoine de Saint-Exupéry</p>
+      </article>
+      <article class="book">
+        <a href="https://www.ukrlib.com.ua/books/printit.php?tid=508" target="_blank" rel="noopener">
+          <div class="book-cover cover-2">Forest Song</div>
+          <h3>Forest Song</h3>
+        </a>
+        <p>Lesya Ukrainka</p>
+      </article>
+      <article class="book">
+        <a href="https://www.ukrlib.com.ua/books/printitzip.php?tid=1058" target="_blank" rel="noopener">
+          <div class="book-cover cover-3">Shadows of Forgotten Ancestors</div>
+          <h3>Shadows of Forgotten Ancestors</h3>
+        </a>
+        <p>Mykhailo Kotsiubynsky</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-subscribe">
+      <h2>Get the newsletter</h2>
+      <p>New arrivals and reading events, once a month.</p>
+      <form class="footer-form" action="#" onsubmit="event.preventDefault(); this.querySelector('.footer-note').textContent = 'Subscribed. Thank you!'; this.reset();">
+        <input type="email" name="email" placeholder="Your email" aria-label="Email" required>
+        <button type="submit">Subscribe</button>
+        <span class="footer-note" role="status"></span>
+      </form>
+    </div>
+    <div class="footer-contacts">
+      <h2>Contacts</h2>
+      <p>вулиця Сумська, 70, Харків, Харківська область, 61000</p>
+      <p><a href="tel:+380636178266">+380636178266</a></p>
+      <p><a href="mailto:r49620478@gmail.com">r49620478@gmail.com</a></p>
+      <p>Mon–Sat, 10:00–19:00</p>
+    </div>
+  </footer>
+</body>
+</html>
